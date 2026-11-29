@@ -10,7 +10,7 @@ Juego de supervivencia paleolítica en 2.5D (personajes 2D en un mundo 3D). Un h
   - `01-camara` (v0.2–v0.4): cámara y movimiento. Página: https://claude.ai/artifact/29e5sA3vmxDf3LxiPjzs5x
   - `02-pelea` (v0.5–v0.7, **validado**): pelea contra un lobo. Página: https://claude.ai/artifact/37JS7y2y61waM6yhbMTViX
   - `03-noche` (v0.8–v0.12, **validado**): sobrevivir una noche. Página: https://claude.ai/artifact/54gDsJLDExr2BskTHLqc2Q
-  - `04-companero` (v0.13, **en prueba**): un compañero, Oko, con cuatro gestos y lobos en pareja. Página: PENDIENTE_URL
+  - `04-companero` (v0.13, **en prueba**): un compañero, Oko, con cuatro gestos y lobos en pareja. Página: https://claude.ai/artifact/6cT8wtnp6mmF816ADwzCVi
   - `index.html` + `src/` en la raíz: prototipo 2D original (v0.1), descartado.
 - **Herramientas:** `herramientas/` — `vite.pagina.config.js` + `empaquetar.py` (un prototipo a un solo HTML publicable), `grabar-avance.cjs`, `grabar-pelea.cjs`, `grabar-noche.cjs`, `grabar-companero.cjs` (graban video con Playwright). En `04-companero`, `window.__clan.sim(segundos, fn)` corre la simulación sin dibujar, para medir el equilibrio con bots en segundos.
 
