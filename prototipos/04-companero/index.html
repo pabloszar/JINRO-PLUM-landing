@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>Clan · Prototipo del compañero</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="vignette"></div>
+    <div id="frost"></div>
+    <div id="hungry"></div>
+    <div id="hurt"></div>
+    <div id="flash"></div>
+    <div id="hud">
+      <div id="mode">Exploración</div>
+      <div id="time">Atardecer</div>
+    </div>
+    <div id="toast"></div>
+    <div id="prompt"></div>
+    <div id="sleep"><span>Durmiendo… pulsa una tecla o toca para despertar</span></div>
+    <div id="bars" class="hidden">
+      <div>Vida <span><i id="bar-hp"></i></span></div>
+      <div>Energía <span><i id="bar-en"></i></span></div>
+      <div>Calor <span><i id="bar-warm"></i></span></div>
+      <div>Hambre <span><i id="bar-food"></i></span></div>
+      <div>Leña del fuego <span><i id="bar-fuel"></i></span></div>
+      <div>Lobo <span><i id="bar-wolf"></i></span></div>
+      <div>Oko <span><i id="bar-mate"></i></span></div>
+      <div>Miedo de Oko <span><i id="bar-fear"></i></span></div>
+      <div id="bar-order"></div>
+      <div id="bar-state"></div>
+    </div>
+    <div id="help">
+      <b>Prototipo 4 · Un compañero</b>
+      <div>Oko pasa la noche contigo. Llega con él al amanecer. Los lobos ahora vienen en pareja.</div>
+      <div>Gestos: <kbd>1</kbd> sígueme · <kbd>2</kbd> espera (junto al fuego, lo cuida) · <kbd>3</kbd> ataca · <kbd>4</kbd> huye al fuego</div>
+      <div><kbd>WASD</kbd> caminar · <kbd>Shift</kbd> correr / tocar: esquivar · <kbd>Espacio</kbd> saltar · <kbd>Mouse</kbd> cámara</div>
+      <div><kbd>E</kbd> recoger rama · echar leña · comer bayas · <kbd>T</kbd> antorcha · <kbd>Z</kbd> hacer cama (3 ramas) / dormir</div>
+      <div><kbd>Clic</kbd> lanzada · <kbd>Clic derecho</kbd> lanza firme · <kbd>B</kbd> barras de prueba · <kbd>H</kbd> ocultar</div>
+      <div class="hint">Oko tiene miedo: si tiembla, puede no atreverse a atacar o huir solo. De noche, lejos y a oscuras no ve tus gestos. Si muere, no vuelve.</div>
+    </div>
+    <div id="touch-actions">
+      <button id="t-use">Usar</button>
+      <button id="t-torch">Antorcha</button>
+      <button id="t-sleep">Cama / dormir</button>
+      <button id="t-brace">Lanza firme</button>
+      <button id="t-jump">Saltar</button>
+      <button id="t-dodge">Esquivar</button>
+      <button id="t-attack" class="big">Lanzada</button>
+    </div>
+    <button id="t-order">Gestos</button>
+    <div id="orders">
+      <button data-o="follow">Sígueme</button>
+      <button data-o="wait">Espera</button>
+      <button data-o="attack">Ataca</button>
+      <button data-o="flee">Huye</button>
+    </div>
+    <div id="end" class="hidden">
+      <div class="card">
+        <h2 id="end-title"></h2>
+        <p id="end-stats"></p>
+        <button id="btn-again">Otra noche (R)</button>
+      </div>
+    </div>
+    <div id="ver">CLAN · v0.13 · prototipo del compañero</div>
+    <div id="stick"><div id="knob"></div></div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

@@ -4,6 +4,7 @@ Historial de versiones para armar los videos de avances. Cada versión anota su 
 
 | Versión | Commit | Fecha | Qué cambió | Material |
 | --- | --- | --- | --- | --- |
+| v0.13 · Un compañero | `PENDIENTE` | 2026-11-29 | Prototipo 4. Oko pasa la noche contigo y obedece cuatro gestos que tu personaje hace con el brazo (teclas 1 a 4; en celular, botón Gestos): sígueme (junta ramas por el camino), espera (junto al fuego lo cuida y echa leña), ataca y huye al fuego. Tiene miedo y se le ve (tiembla): puede no atreverse a atacar o huir solo; de noche, lejos y a oscuras no ve tus gestos. Si te atacan a su lado, ayuda sin que se lo pidas. Avisa cuando ve lobos y te despierta si duermes. Los lobos ahora vienen en pareja, se turnan y eligen al más débil o al que está solo. Oko puede morir para siempre. En pruebas (jugador medio, fuera de la luz): solo contra un lobo sobrevive 6 de 10; con Oko contra dos lobos, 5 de 10 sin órdenes y 7 de 10 ordenándole atacar. | [capturas y video](v0.13-companero/) |
 | v0.12 · Joystick con dos zonas | `4ed008c` | 2026-11-14 | En celular, el joystick tiene un círculo interior para caminar (más empuje, más rápido) y un anillo exterior para correr, marcado en pantalla; la perilla se pone naranja al correr (cuando gastas más energía) y el teléfono vibra al entrar a correr. | [capturas](v0.12-joystick/) |
 | v0.11 · Dormir | `1e3d678` | 2026-11-14 | Cama de 3 ramas junto al fuego; con el fuego fuerte puedes dormir y la noche corre unas 10 veces más rápido, pero el fuego también se consume: te despierta el frío, el hambre o un lobo que se acerca. Aullidos y llegadas de lobos sin ritmo fijo (a veces llega en silencio). Un poco menos duro: más leña al inicio, el fuego dura más y el frío pega menos. Corregido: después de usar la antorcha no se podía usar la lanza firme. | [capturas](v0.11-dormir/) |
 | v0.10 · Lobos que van y vienen | `d932ba8` | 2026-11-14 | Ya no hay un lobo siempre al acecho: cada cierto tiempo puede llegar uno, anunciado por un aullido, con más probabilidad si el fuego está débil, si sangras o si andas a oscuras. Si te quedas en la luz, pierde interés y se va. Al amanecer se retiran. Las bayas vuelven a su distancia original, pero visibles de noche. | — |
@@ -19,6 +20,7 @@ Historial de versiones para armar los videos de avances. Cada versión anota su 
 
 ## Decisiones que cambiaron el rumbo
 
+- **v0.12 → v0.13:** se prueba la pregunta del prototipo 4: ¿se siente distinto tener a alguien? El compañero no es un robot: tiene miedo, se equivoca al defenderse y puede morir. Con él llegan lobos en pareja para que su ayuda importe.
 - **Prototipo 3 cerrado (v0.12):** validado jugando. La noche da miedo y dormir sirve de válvula de escape. Se anota para la versión final una niebla con desenfoque tipo diorama, como en el remake de Zelda: Link's Awakening.
 - **v0.1 → v0.2:** se descarta el 2D plano y la mecánica de ritmo; se elige 2.5D (personajes 2D en un mundo 3D) para dar profundidad y una cámara cinematográfica.
 - **v0.10 → v0.11:** la noche quedó en el límite entre "da miedo" y "ya no quiero jugar"; dormir se vuelve la válvula de escape, y los aullidos dejan de ser medibles.
@@ -34,4 +36,4 @@ Historial de versiones para armar los videos de avances. Cada versión anota su 
 
 ## Cómo se graba el material
 
-Las capturas y el video se generan con un navegador automatizado que juega una ruta fija (`herramientas/grabar-avance.cjs`) o, para las peleas, un bot que reacciona a las señales del lobo (`herramientas/grabar-pelea.cjs`) (caminar, sentarse junto al fuego, pasar a la noche, encuentro con el lobo). Así cada versión se graba con el mismo recorrido y se puede comparar lado a lado en el video de avances.
+Las capturas y el video se generan con un navegador automatizado que juega una ruta fija (`herramientas/grabar-avance.cjs`) o, para las peleas, un bot que reacciona a las señales del lobo (`herramientas/grabar-pelea.cjs`, `herramientas/grabar-companero.cjs`) (caminar, sentarse junto al fuego, pasar a la noche, encuentro con el lobo). Así cada versión se graba con el mismo recorrido y se puede comparar lado a lado en el video de avances.

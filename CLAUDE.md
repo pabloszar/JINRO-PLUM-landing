@@ -10,8 +10,9 @@ Juego de supervivencia paleolítica en 2.5D (personajes 2D en un mundo 3D). Un h
   - `01-camara` (v0.2–v0.4): cámara y movimiento. Página: https://claude.ai/artifact/29e5sA3vmxDf3LxiPjzs5x
   - `02-pelea` (v0.5–v0.7, **validado**): pelea contra un lobo. Página: https://claude.ai/artifact/37JS7y2y61waM6yhbMTViX
   - `03-noche` (v0.8–v0.12, **validado**): sobrevivir una noche. Página: https://claude.ai/artifact/54gDsJLDExr2BskTHLqc2Q
+  - `04-companero` (v0.13, **en prueba**): un compañero, Oko, con cuatro gestos y lobos en pareja. Página: PENDIENTE_URL
   - `index.html` + `src/` en la raíz: prototipo 2D original (v0.1), descartado.
-- **Herramientas:** `herramientas/` — `vite.pagina.config.js` + `empaquetar.py` (un prototipo a un solo HTML publicable), `grabar-avance.cjs`, `grabar-pelea.cjs`, `grabar-noche.cjs` (graban video con Playwright).
+- **Herramientas:** `herramientas/` — `vite.pagina.config.js` + `empaquetar.py` (un prototipo a un solo HTML publicable), `grabar-avance.cjs`, `grabar-pelea.cjs`, `grabar-noche.cjs`, `grabar-companero.cjs` (graban video con Playwright). En `04-companero`, `window.__clan.sim(segundos, fn)` corre la simulación sin dibujar, para medir el equilibrio con bots en segundos.
 
 ## Decisiones ya tomadas (no reabrir sin que el usuario lo pida)
 
@@ -23,12 +24,13 @@ Juego de supervivencia paleolítica en 2.5D (personajes 2D en un mundo 3D). Un h
 - Combate (validado en v0.7): el lobo avisa (se agacha), corrige el salto, castiga errores, lee la lanza firme (solo funciona levantándola en el último cuarto de segundo), puede derribarte; heridas que tardan en sanar; cansancio gradual.
 - Noche (v0.11): el fuego consume leña, frío, hambre, antorcha, lobos que pueden o no venir (sin ritmo fijo) y pierden interés si te quedas en la luz; cama y dormir para acelerar la noche.
 - Controles táctiles (v0.12): botones chicos en arco y contextuales; joystick con círculo interior para caminar y anillo exterior para correr (perilla naranja).
+- Compañero (v0.13, en prueba): gestos 1–4 (sígueme, espera/cuida el fuego, ataca, huye); miedo visible que le hace dudar o huir; ve tus gestos solo de cerca o con luz; ayuda solo si te atacan a su lado; avisa y te despierta; muerte permanente. Lobos en pareja que se turnan y eligen al más débil.
 - Por probar más adelante: encender el fuego donde quieras.
 - Versión final: niebla y desenfoque tipo diorama como el remake de Zelda: Link's Awakening (anotado en el documento, sección de estética).
 
 ## Siguiente paso
 
-**Prototipo 4, un compañero** que te sigue y obedece cuatro gestos (sígueme, espera, ataca, huye). Pregunta a validar: ¿se siente distinto tener a alguien? Esperando que el usuario dé luz verde.
+Esperando que el usuario juegue la v0.13 (compañero) y responda: ¿se siente distinto tener a alguien? ¿Oko se siente persona o robot? ¿Los gestos se entienden? Después: **prototipo 5, simulación del clan sin gráficos** (crónica de texto de 5 años).
 
 ## Forma de trabajar con este usuario
 

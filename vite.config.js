@@ -10,6 +10,7 @@ export default defineConfig({
         camara: resolve(import.meta.dirname, 'prototipos/01-camara/index.html'),
         pelea: resolve(import.meta.dirname, 'prototipos/02-pelea/index.html'),
         noche: resolve(import.meta.dirname, 'prototipos/03-noche/index.html'),
+        companero: resolve(import.meta.dirname, 'prototipos/04-companero/index.html'),
       },
     },
   },
