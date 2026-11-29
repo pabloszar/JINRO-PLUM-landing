@@ -19,6 +19,7 @@ Historial de versiones para armar los videos de avances. Cada versión anota su 
 
 ## Decisiones que cambiaron el rumbo
 
+- **Prototipo 3 cerrado (v0.12):** validado jugando. La noche da miedo y dormir sirve de válvula de escape. Se anota para la versión final una niebla con desenfoque tipo diorama, como en el remake de Zelda: Link's Awakening.
 - **v0.1 → v0.2:** se descarta el 2D plano y la mecánica de ritmo; se elige 2.5D (personajes 2D en un mundo 3D) para dar profundidad y una cámara cinematográfica.
 - **v0.10 → v0.11:** la noche quedó en el límite entre "da miedo" y "ya no quiero jugar"; dormir se vuelve la válvula de escape, y los aullidos dejan de ser medibles.
 - **v0.9 → v0.10:** era raro que siempre hubiera un lobo acechando; ahora puede o no venir. Ideas anotadas para después: dormir para saltar la noche y encender el fuego donde quieras.

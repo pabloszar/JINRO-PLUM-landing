@@ -9,7 +9,7 @@ Juego de supervivencia paleolítica en 2.5D (personajes 2D en un mundo 3D). Un h
 - **Prototipos:** `prototipos/<nn-nombre>/` (Vite + Three.js, sin otras dependencias). Cada uno parte del anterior.
   - `01-camara` (v0.2–v0.4): cámara y movimiento. Página: https://claude.ai/artifact/29e5sA3vmxDf3LxiPjzs5x
   - `02-pelea` (v0.5–v0.7, **validado**): pelea contra un lobo. Página: https://claude.ai/artifact/37JS7y2y61waM6yhbMTViX
-  - `03-noche` (v0.8–v0.12, **en prueba**): sobrevivir una noche. Página: https://claude.ai/artifact/54gDsJLDExr2BskTHLqc2Q
+  - `03-noche` (v0.8–v0.12, **validado**): sobrevivir una noche. Página: https://claude.ai/artifact/54gDsJLDExr2BskTHLqc2Q
   - `index.html` + `src/` en la raíz: prototipo 2D original (v0.1), descartado.
 - **Herramientas:** `herramientas/` — `vite.pagina.config.js` + `empaquetar.py` (un prototipo a un solo HTML publicable), `grabar-avance.cjs`, `grabar-pelea.cjs`, `grabar-noche.cjs` (graban video con Playwright).
 
@@ -24,10 +24,11 @@ Juego de supervivencia paleolítica en 2.5D (personajes 2D en un mundo 3D). Un h
 - Noche (v0.11): el fuego consume leña, frío, hambre, antorcha, lobos que pueden o no venir (sin ritmo fijo) y pierden interés si te quedas en la luz; cama y dormir para acelerar la noche.
 - Controles táctiles (v0.12): botones chicos en arco y contextuales; joystick con círculo interior para caminar y anillo exterior para correr (perilla naranja).
 - Por probar más adelante: encender el fuego donde quieras.
+- Versión final: niebla y desenfoque tipo diorama como el remake de Zelda: Link's Awakening (anotado en el documento, sección de estética).
 
 ## Siguiente paso
 
-Esperando que el usuario juegue la v0.11 (dormir) y diga si la noche ya queda del lado de "da miedo" y no de "ya no quiero jugar". Después: **prototipo 4, un compañero** que te sigue y obedece cuatro gestos (sígueme, espera, ataca, huye).
+**Prototipo 4, un compañero** que te sigue y obedece cuatro gestos (sígueme, espera, ataca, huye). Pregunta a validar: ¿se siente distinto tener a alguien? Esperando que el usuario dé luz verde.
 
 ## Forma de trabajar con este usuario
 
